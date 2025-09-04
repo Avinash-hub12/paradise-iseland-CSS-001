@@ -1,0 +1,39 @@
+h2 {
+            color: #0000FF;
+            text-decoration: underline;
+            font-family: Arial, sans-serif;
+            font-size: 1.5em;
+        }
+
+.p {
+    color: darkcyan;
+}
+li {
+    /* Style for list items */
+    color: rgb(16, 104, 104);
+    font-size: 1.2em;
+}
+
+h1 {
+    /* Style for h1 elements */
+    color: blue;
+    
+}
+
+/*style for the top heading*/
+
+#top{
+    color: cadetblue;
+    font-size: 50px;
+}
+
+/* style for the list of restaurants */
+
+.dec_res {
+    color: cornflowerblue;
+    font-size: 1.2em;
+}
+#des1 {
+    color: red;
+    font-size: 1.2em;
+}
